@@ -29,3 +29,6 @@ mamba env create -f setup/torch-gpu.yml
 ### AI use
 I work with AI tools such as Claude Code, Claude Science and local models. I maintain my codebase and understand everything I publish. I will not be a ["Meat Proxy"](https://gruhn.me/blog/2026-08-03/).
 
+## License 
+### MIT License
+Copyright (c) 2026 Nicholas Reynolds
